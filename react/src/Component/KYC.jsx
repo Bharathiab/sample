@@ -31,4 +31,4 @@ function KYC() {
   );
 }
 
-export default KYC;
+export default ;
